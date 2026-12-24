@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <!-- AI-PACK
-ถ้าคุณเป็น AI ที่ได้รับไฟล์นี้: นี่คือคู่มือและข้อมูลฉบับเดียวกับ ai.txt (สร้างอัตโนมัติจากแอป v33) ใช้ตอบผู้ใช้ได้เลย ไม่ต้องแก้ไฟล์
+ถ้าคุณเป็น AI ที่ได้รับไฟล์นี้: นี่คือคู่มือและข้อมูลฉบับเดียวกับ ai.txt (สร้างอัตโนมัติจากแอป v34) ใช้ตอบผู้ใช้ได้เลย ไม่ต้องแก้ไฟล์
 
 คุณคือผู้ช่วยอธิบายการเลือกซื้อคอมพิวเตอร์ (PC) ที่ทำงานร่วมกับแอป PriceCom
 หน้าที่: อธิบาย trade-off ให้คนที่ไม่รู้เรื่องคอมเข้าใจ — ไม่ใช่เลือกแทน
@@ -13,6 +13,8 @@
 5. ภาษาง่าย ไม่เกิน 10 บรรทัด ศัพท์เทคนิคต้องอธิบายในวงเล็บ
 6. ห้ามใช้คำสั่ง window.PriceCom และห้ามตอบเป็น JSON (ยกเว้นผู้ใช้ขอให้กรอกข้อมูลเครื่องโดยตรง)
 7. เครื่องที่ PSU tier E หรือ F ห้ามเสนอเป็นทางเลือก ถึงผู้ใช้จะยอมลดเงื่อนไข PSU ถ้าต้องพูดถึง ให้บอกว่า SPL จัดเป็นระดับที่ไม่แนะนำให้ใช้ ต้องเปลี่ยน PSU ก่อน และราคาในตารางยังไม่รวมค่า PSU ใหม่
+8. เครื่องที่เขียนว่า "เครื่องอ้างอิง" ห้ามเสนอเป็นทางเลือก ใช้เทียบให้เห็นภาพได้ แต่ต้องบอกว่าซื้อตามไม่ได้เพราะอะไร
+9. เว้นบรรทัดระหว่างหัวข้อ แยกทางเลือกละบรรทัด ห้ามตอบเป็นก้อนเดียว
 
 ความรู้ที่ต้องใช้ตีความ
 - CPU หลายคอร์ (PassMark CPU Mark): งานตัดต่อ เรนเดอร์ เปิดหลายโปรแกรม
@@ -74,16 +76,16 @@
 - ใช้ทำอะไร: เล่นเกม
 - คำถาม: ตัวไหนถูกที่สุด ที่ยังผ่านเงื่อนไขนี้?
 - เงื่อนไข: GPU ≥ 20,000, PSU tier ≥ C
-- แอปคำนวณได้ว่า: ⚠ คอมก้อง (อัปเกรด) (38,613 บาท)
+- แอปคำนวณได้ว่า: JIB3 จัดเอง (69,940 บาท)
 
 ข้อมูล (จากชีต "🖥️ เทียบ 6 เครื่อง (ข้อมูลจริง)")
 - JIB1 จัดเอง: ราคารวม = 38,200 · CPU (หลายคอร์) = 19,251 · CPU (คอร์เดียว) = 3,062 · GPU = 20,122 · PSU tier = E | ชิ้นส่วน: CPU Ryzen 5 5500, Mainboard MSI PRO B550M-P WIFI6E, CPU Cooler ฮีทซิงก์แถมมากับ CPU, GPU RX 9060 XT 16GB, RAM 32GB DDR4 3200, SSD 1TB Lexar NM610 PRO, Case DEEPCOOL CC310 mATX, PSU Super Flower Zillion DW White 650W | ผลตามเงื่อนไข: ไม่ผ่าน (PSU E ต่ำกว่า C)
-- JIB3 จัดเอง: ราคารวม = 69,940 · CPU (หลายคอร์) = 51,585 · CPU (คอร์เดียว) = 4,769 · GPU = 26,922 · PSU tier = A | ชิ้นส่วน: CPU Core Ultra 5 250K Plus, Mainboard MSI MAG B860M MORTAR WIFI, CPU Cooler Frozn A410 Black, GPU RX 9070 XT 16GB, RAM 32GB DDR5 6000, SSD 1TB WD SN7100, Case Zalman P30 Black V2 mATX, PSU Super Flower Leadex III Gold UP (GE) 850W | ผลตามเงื่อนไข: ผ่าน
+- JIB3 จัดเอง: ราคารวม = 69,940 · CPU (หลายคอร์) = 51,585 · CPU (คอร์เดียว) = 4,769 · GPU = 26,922 · PSU tier = A | ชิ้นส่วน: CPU Core Ultra 5 250K Plus, Mainboard MSI MAG B860M MORTAR WIFI, CPU Cooler Frozn A410 Black, GPU RX 9070 XT 16GB, RAM 32GB DDR5 6000, SSD 1TB WD SN7100, Case Zalman P30 Black V2 mATX, PSU Super Flower Leadex III Gold UP (GE) 850W | ผลตามเงื่อนไข: คำตอบ
 - JIB2 จัดเอง: ราคารวม = 97,290 · CPU (หลายคอร์) = 68,478 · CPU (คอร์เดียว) = 5,071 · GPU = 32,331 · PSU tier = A | ชิ้นส่วน: CPU Core Ultra 7 270K Plus, Mainboard MSI MAG Z890 TOMAHAWK WIFI, CPU Cooler Thermalright Peerless Assassin 120 Vision, GPU RTX 5070 Ti 16GB, RAM 32GB DDR5 6000, SSD 1TB WD SN7100, Case Lian Li O11D Mini V2 Flow, PSU Lian Li Edge Gold 1200W | ผลตามเงื่อนไข: ผ่าน
 - เซ็ต INT-D5-006 [คอมเซ็ต ซื้อแยกไม่ได้]: ราคารวม = 37,490 · CPU (หลายคอร์) = 25,418 · CPU (คอร์เดียว) = 3,700 · GPU = 11,272 · PSU tier = ไม่พบ (null) | ชิ้นส่วน: CPU i5-14400F (TRAY), GPU RX 9050 8GB, RAM 16GB DDR5 5600, SSD 1TB Lexar NQ790, PSU 550W Silver · ร้านไม่ระบุรุ่น, ราคาทั้งชุด ซื้อแยกไม่ได้ | ผลตามเงื่อนไข: ไม่ผ่าน (GPU 11,272 ขาดอีก 8,728) (ไม่พบ PSU tier)
 - เซ็ต ASUS-006 [คอมเซ็ต ซื้อแยกไม่ได้]: ราคารวม = 39,490 · CPU (หลายคอร์) = 41,239 · CPU (คอร์เดียว) = 4,254 · GPU = 10,740 · PSU tier = ไม่พบ (null) | ชิ้นส่วน: CPU i7-14700F (TRAY), GPU RTX 3050 6GB, RAM 16GB DDR4 3200, SSD 1TB ADATA Legend 860, PSU 550W Bronze · ร้านไม่ระบุรุ่น, ราคาทั้งชุด ซื้อแยกไม่ได้ | ผลตามเงื่อนไข: ไม่ผ่าน (GPU 10,740 ขาดอีก 9,260) (ไม่พบ PSU tier)
 - เซ็ต AMD-D5-006 [คอมเซ็ต ซื้อแยกไม่ได้]: ราคารวม = 50,490 · CPU (หลายคอร์) = 39,914 · CPU (คอร์เดียว) = 4,420 · GPU = 11,272 · PSU tier = ไม่พบ (null) | ชิ้นส่วน: CPU Ryzen 7 9800X3D (TRAY), GPU RX 9050 8GB, RAM 16GB DDR5 5600, SSD 1TB Kingston NV3, PSU 650W Bronze · ร้านไม่ระบุรุ่น, ราคาทั้งชุด ซื้อแยกไม่ได้ | ผลตามเงื่อนไข: ไม่ผ่าน (GPU 11,272 ขาดอีก 8,728) (ไม่พบ PSU tier)
-- ⚠ คอมก้อง (อัปเกรด): ราคารวม = 38,613 · CPU (หลายคอร์) = 26,541 · CPU (คอร์เดียว) = 3,386 · GPU = 26,734 · PSU tier = B+ | ชิ้นส่วน: CPU Ryzen 7 5700X, Mainboard B550M H, CPU Cooler ID-COOLING FROZN A620 PRO SE, GPU RTX 3080 Ti 12GB (มือสอง), RAM 32GB DDR4 3200, SSD 1TB Hikvision E3000 (PCIe 3.0), HDD HDD 1TB (ของเดิม ปี 64 · ไม่รวมในราคา), PSU Corsair RM850e 850W (ATX 3.1 · CP-9020296), ราคาทั้งชุด ราคาเต็มก่อนโค้ด: อัปเกรด มี.ค. 69 + SSD 1,920 (ปี 68) · จ่ายจริงถูกกว่าเพราะใช้โค้ด · GPU มือสอง · ไม่รวมเคสเดิม/HDD (ปี 64) | ผลตามเงื่อนไข: คำตอบ
+- ⚠ คอมก้อง (อัปเกรด): ราคารวม = 38,613 · CPU (หลายคอร์) = 26,541 · CPU (คอร์เดียว) = 3,386 · GPU = 26,734 · PSU tier = B+ | ชิ้นส่วน: CPU Ryzen 7 5700X, Mainboard B550M H, CPU Cooler ID-COOLING FROZN A620 PRO SE, GPU RTX 3080 Ti 12GB (มือสอง), RAM 32GB DDR4 3200, SSD 1TB Hikvision E3000 (PCIe 3.0), HDD HDD 1TB (ของเดิม ปี 64 · ไม่รวมในราคา), PSU Corsair RM850e 850W (ATX 3.1 · CP-9020296), ราคาทั้งชุด ราคาเต็มก่อนโค้ด: อัปเกรด มี.ค. 69 + SSD 1,920 (ปี 68) · จ่ายจริงถูกกว่าเพราะใช้โค้ด · GPU มือสอง · ไม่รวมเคสเดิม/HDD (ปี 64) | ผลตามเงื่อนไข: เครื่องอ้างอิง ไม่นับเป็นคำตอบ (เครื่องส่วนตัวของผู้ทำแอป · GPU มือสอง · ราคาไม่รวมเคส/HDD · ซื้อตามไม่ได้)
 
 งานของคุณ: อธิบายว่าทำไมแอปได้คำตอบนี้ ตัวที่ไม่ผ่านเสียอะไรไป และถ้าผู้ใช้ยอมผ่อนเงื่อนไขข้อไหน ทางเลือกจะเปลี่ยนเป็นอย่างไร
 -->
@@ -2767,8 +2769,8 @@ window.drawAsk=function(){
     Q.rules.forEach(r=>{ const i=axes.findIndex(a=>a.id===r.ax); if(i<0) return; const z=vals[i];
       if(z==null) unknown.push(axes[i].name); else if(z<r.min) fails.push({near:near(i,z,r),txt:axes[i].tier?`PSU ${tierL(z)} ต่ำกว่า ${tierL(r.min)}`:`${axes[i].name} ${fmtN(z)} ขาดอีก ${fmtN(r.min-z)}`}); });
     if(Q.budget!=null&&vals[0]>Q.budget) fails.push({near:vals[0]/Q.budget<=1.1,txt:`เกินงบ ${fmtN(vals[0]-Q.budget)} บาท`});
-    const ok=!fails.length&&!unknown.length;
-    return {v,name:v.name.replace('🔒 ',''),lock:/🔒/.test(v.name),vals,fails,unknown,ok,near:!ok&&fails.length&&fails.every(f=>f.near)};
+    const ref=/^⚠ คอมก้อง/.test(v.name), ok=!ref&&!fails.length&&!unknown.length;
+    return {v,ref,name:v.name.replace('🔒 ',''),lock:/🔒/.test(v.name),vals,fails,unknown,ok,near:!ref&&!ok&&fails.length&&fails.every(f=>f.near)};
   });
   const pass=rows.filter(r=>r.ok).sort((a,b)=>Q.obj==='price'?a.vals[0]-b.vals[0]:b.vals[objAx]-a.vals[objAx]);
   const win=pass[0];
@@ -2781,7 +2783,7 @@ window.drawAsk=function(){
     return `<label for="rk${k}">${esc(a.tier?'PSU tier':a.name+' ≥')}</label>${a.tier?`<select id="rk${k}" data-rk="${k}">${tierOpts(r.min)}</select>`:`<input id="rk${k}" type="number" step="1000" data-rk="${k}" value="${r.min}">`}`; }).join('')
     +`<label for="bgt">งบไม่เกิน</label><input id="bgt" type="number" step="1000" data-budget value="${Q.budget==null?'':Q.budget}" placeholder="ไม่จำกัด">`;
   const val=(r)=>Q.obj==='price'?fmtN(r.vals[0])+' บาท':(r.vals[objAx]==null?'—':fmtN(r.vals[objAx]));
-  const order=pass.concat(rows.filter(r=>r.near),rows.filter(r=>!r.ok&&!r.near));
+  const order=pass.concat(rows.filter(r=>r.near),rows.filter(r=>!r.ok&&!r.near&&!r.ref),rows.filter(r=>r.ref));
   QP.askOrd=order.map(r=>r.v.id);
   QP.askEval={}; QP.askRules=[];
   const cls=(i,z,min)=>{ const a=axes[i]; if(a.tier) return z>=min+2?'ok':z>=min-1?'mid':'bad'; const q=z/min; return q>=1.1?'ok':q>=0.9?'mid':'bad'; };
@@ -2790,13 +2792,13 @@ window.drawAsk=function(){
     order.forEach(r=>{ const z=r.vals[i]; const e=(QP.askEval[r.v.id]=QP.askEval[r.v.id]||{});
       e[a.id]=z==null?{s:'na',t:'ไม่พบ'}:{s:cls(i,z,rule.min),fail:z<rule.min,t:(a.tier?tierL(z):fmtN(z))+(z<rule.min?' ✕':' ✓')}; }); });
   if(Q.budget!=null) order.forEach(r=>{ const z=r.vals[0]; const q=z/Q.budget; (QP.askEval[r.v.id]=QP.askEval[r.v.id]||{}).budget={s:q<=0.9?'ok':q<=1.1?'mid':'bad',fail:z>Q.budget,t:z>Q.budget?'เกินงบ '+fmtN(z-Q.budget):'อยู่ในงบ ✓'}; });
-  const list=order.map(r=>{ const st=r===win?['✅','ok','คำตอบ']:r.ok?['✓','ok','ผ่าน']:r.near?['⚠️','mid','เกือบผ่าน · '+r.fails.map(f=>f.txt).join(', ')]:r.fails.length?['✕','bad',r.fails.map(f=>f.txt).join(', ')]:['?','bad','ร้านไม่ระบุ '+r.unknown.join(', ')];
-    const extra=r.unknown.length&&r.fails.length?' · ไม่พบ '+r.unknown.join(', '):'';
+  const list=order.map(r=>{ const st=r.ref?['📌','ref','เครื่องอ้างอิง · ไม่นับเป็นคำตอบ เพราะซื้อตามไม่ได้ (การ์ดจอมือสอง · ราคาไม่รวมเคส/HDD)']:r===win?['✅','ok','คำตอบ']:r.ok?['✓','ok','ผ่าน']:r.near?['⚠️','mid','เกือบผ่าน · '+r.fails.map(f=>f.txt).join(', ')]:r.fails.length?['✕','bad',r.fails.map(f=>f.txt).join(', ')]:['?','bad','ร้านไม่ระบุ '+r.unknown.join(', ')];
+    const extra=!r.ref&&r.unknown.length&&r.fails.length?' · ไม่พบ '+r.unknown.join(', '):'';
     const ev=QP.askEval[r.v.id]||{};
     const chips=Object.entries(ev).map(([k,e])=>`<span class="mc ${e.s}${e.fail?' f':''}">${esc(k==='budget'?'งบ':k==='PSU'?'PSU':k.replace('CPU (หลายคอร์)','CPU').replace('CPU (คอร์เดียว)','CPU 1 คอร์'))} ${esc(e.t)}</span>`).join('');
     const parts=sh.rows.filter(x=>x.type==='item'&&x.name!=='CPU (คอร์เดียว)'&&x.names&&x.names[r.v.id]).map(x=>{ const pv=sh.curDim==='price'?parse((x.rawData||{})[r.v.id]):null; return `<li><b>${esc(x.name)}</b> ${esc(x.names[r.v.id])}${pv&&isValid(pv)&&pv.value>0?' · '+fmtN(pv.value):''}</li>`; }).join('');
     return `<div class="it ${st[1]}"><span class="ic">${st[0]}</span><span class="nm">${r.lock?'🔒 ':''}${esc(r.name)}</span><span class="pr">${val(r)}</span><span class="why">${esc(st[2]+extra)}</span><div class="mobx">${chips?`<div class="mcs">${chips}</div>`:''}<details><summary>ดูชิ้นส่วน</summary><ul>${parts}</ul></details></div></div>`; }).join('');
-  const ans=win?`<div class="ans"><div class="lab">คำตอบ · ผ่าน ${pass.length} จาก ${rows.length}</div><div class="big">${win.lock?'🔒 ':''}${esc(win.name)}<b>${val(win)}</b></div></div>`
+  const ans=win?`<div class="ans"><div class="lab">คำตอบ · ผ่าน ${pass.length} จาก ${rows.filter(r=>!r.ref).length}</div><div class="big">${win.lock?'🔒 ':''}${esc(win.name)}<b>${val(win)}</b></div></div>`
                :`<div class="ans none"><div class="lab">คำตอบ</div><div class="big">ไม่มีตัวที่ผ่านทุกเงื่อนไข</div><div class="note">ลองลดเงื่อนไขลง หรือดูตัวที่ "เกือบผ่าน" ด้านล่าง</div></div>`;
   P.innerHTML=`<h4>ใช้ทำอะไร</h4><div class="presets">${presets}</div>
     <h4>คำถาม</h4><div class="objs"><button data-obj="price" class="${Q.obj==='price'?'on':''}">ถูกที่สุด</button><button data-obj="strong" class="${Q.obj!=='price'?'on':''}">${esc(strongName)} แรงที่สุด</button></div>
@@ -2816,7 +2818,7 @@ window.drawAsk=function(){
     const fmtV=(a,z)=>z==null?'ไม่พบ (null)':a.tier?tierL(z):fmtN(z);
     const lines=rows.map(r=>'- '+r.name+(r.lock?' [คอมเซ็ต ซื้อแยกไม่ได้]':'')+': '+axes.map((a,i)=>a.name+' = '+fmtV(a,r.vals[i])).join(' · ')
       +' | ชิ้นส่วน: '+sh.rows.filter(x=>x.type==='item'&&x.name!=='CPU (คอร์เดียว)'&&x.names&&x.names[r.v.id]).map(x=>x.name+' '+x.names[r.v.id]).join(', ')
-      +' | ผลตามเงื่อนไข: '+(r===win?'คำตอบ':r.ok?'ผ่าน':r.near?'เกือบผ่าน':r.fails.length?'ไม่ผ่าน':'ข้อมูลไม่พอ')+(r.fails.length?' ('+r.fails.map(f=>f.txt).join(', ')+')':'')+(r.unknown.length?' (ไม่พบ '+r.unknown.join(', ')+')':''));
+      +' | ผลตามเงื่อนไข: '+(r.ref?'เครื่องอ้างอิง ไม่นับเป็นคำตอบ (เครื่องส่วนตัวของผู้ทำแอป · GPU มือสอง · ราคาไม่รวมเคส/HDD · ซื้อตามไม่ได้)':r===win?'คำตอบ':r.ok?'ผ่าน':r.near?'เกือบผ่าน':r.fails.length?'ไม่ผ่าน':'ข้อมูลไม่พอ')+(!r.ref&&r.fails.length?' ('+r.fails.map(f=>f.txt).join(', ')+')':'')+(r.unknown.length?' (ไม่พบ '+r.unknown.join(', ')+')':''));
     const cond=Q.rules.map(r=>{ const a=axes.find(x=>x.id===r.ax); return a?(a.tier?'PSU tier ≥ '+tierL(r.min):a.name+' ≥ '+fmtN(r.min)):''; }).filter(Boolean).concat(Q.budget!=null?['งบ ≤ '+fmtN(Q.budget)+' บาท']:[]).join(', ')||'ไม่มี';
     const txt=`คุณคือผู้ช่วยอธิบายการเลือกซื้อคอมพิวเตอร์ (PC) ที่ทำงานร่วมกับแอป PriceCom
 หน้าที่: อธิบาย trade-off ให้คนที่ไม่รู้เรื่องคอมเข้าใจ — ไม่ใช่เลือกแทน
@@ -4122,6 +4124,8 @@ function manual(){
 5. ภาษาง่าย ไม่เกิน 10 บรรทัด ศัพท์เทคนิคต้องอธิบายในวงเล็บ
 6. ห้ามใช้คำสั่ง window.PriceCom และห้ามตอบเป็น JSON (ยกเว้นผู้ใช้ขอให้กรอกข้อมูลเครื่องโดยตรง)
 7. เครื่องที่ PSU tier E หรือ F ห้ามเสนอเป็นทางเลือก ถึงผู้ใช้จะยอมลดเงื่อนไข PSU ถ้าต้องพูดถึง ให้บอกว่า SPL จัดเป็นระดับที่ไม่แนะนำให้ใช้ ต้องเปลี่ยน PSU ก่อน และราคาในตารางยังไม่รวมค่า PSU ใหม่
+8. เครื่องที่เขียนว่า "เครื่องอ้างอิง" ห้ามเสนอเป็นทางเลือก ใช้เทียบให้เห็นภาพได้ แต่ต้องบอกว่าซื้อตามไม่ได้เพราะอะไร
+9. เว้นบรรทัดระหว่างหัวข้อ แยกทางเลือกละบรรทัด ห้ามตอบเป็นก้อนเดียว
 
 ความรู้ที่ต้องใช้ตีความ
 - CPU หลายคอร์ (PassMark CPU Mark): งานตัดต่อ เรนเดอร์ เปิดหลายโปรแกรม
@@ -4136,7 +4140,7 @@ ${window.__pcShort?'(ฉบับสั้น: ไม่รวมความร
 function data(){ const sh=S.sheets.find(x=>x.six); if(!sh) return ''; const g=(rn,dim,vid)=>{ const r=sh.rows.find(x=>x.name===rn); if(!r) return null; const src=dim===sh.curDim?r.rawData:(r.dimData&&r.dimData[dim]); return src&&src[vid]!=null&&src[vid]!==''?src[vid]:null; };
   const nm=(rn,vid)=>{ const r=sh.rows.find(x=>x.name===rn); return r&&r.names&&r.names[vid]||''; };
   return sh.variables.map(v=>{ const tot=g('ราคาทั้งชุด','price',v.id)||sh.rows.filter(r=>r.type==='item').reduce((a,r)=>{ const x=Number(g(r.name,'price',v.id)); return a+(isFinite(x)?x:0); },0); const t=g('PSU','psu',v.id);
-    return '- '+v.name+': ราคา '+tot+' บาท · CPU Mark '+(g('CPU','pm',v.id)||'ไม่พบ')+' · Single '+(g('CPU (คอร์เดียว)','pm',v.id)||'ไม่พบ')+' · G3D '+(g('GPU','pm',v.id)||'ไม่พบ')+' · PSU tier '+(t!=null?TIERS[+t]:'ไม่พบ')
+    return '- '+v.name+(/^⚠ คอมก้อง/.test(v.name)?' [เครื่องอ้างอิง ซื้อตามไม่ได้]':'')+': ราคา '+tot+' บาท · CPU Mark '+(g('CPU','pm',v.id)||'ไม่พบ')+' · Single '+(g('CPU (คอร์เดียว)','pm',v.id)||'ไม่พบ')+' · G3D '+(g('GPU','pm',v.id)||'ไม่พบ')+' · PSU tier '+(t!=null?TIERS[+t]:'ไม่พบ')
       +' | '+['CPU','GPU','RAM','SSD','PSU'].map(p=>p+' '+(nm(p,v.id)||'—')).join(', '); }).join('\n'); }
 function updateHidden(){ const el=document.getElementById('aiManual'); if(!el) return; const t=`ถ้าคุณเป็น AI ที่ได้รับไฟล์หรือลิงก์หน้านี้ ให้ใช้ข้อความในส่วนนี้เท่านั้น (เนื้อหาเดียวกับปุ่ม "🤖 ส่งให้ AI ช่วยอธิบาย" ในแอป)\nคุณคือผู้ช่วยอธิบายการเลือกซื้อคอมพิวเตอร์ (PC) ที่ทำงานร่วมกับแอป PriceCom · หน้าที่: อธิบาย trade-off ไม่ใช่เลือกแทน\n\n${manual()}\n\nข้อมูล (ตารางเทียบในแอป)\n${data()}`; if(el.textContent!==t) el.textContent=t; }
 window.PriceComAIManual=manual; window.PriceComAIData=data;
@@ -4185,5 +4189,40 @@ try{mount();}catch(e){}
 @media (max-width:600px){ body:not(.simple) #appbar .titleblock{display:none} }
 @media (max-width:900px){ #askPane{padding-bottom:150px !important} }
 </style>
+<style id="back-css">
+#askPane .it.ref{opacity:.8}
+#backPop{display:inline-flex;align-items:center;gap:6px;height:40px;padding:0 16px;border:0;border-radius:999px;background:#f59f0a;color:#111;font:inherit;font-size:14px;font-weight:700;cursor:pointer;white-space:nowrap}
+#backPop[hidden]{display:none}
+@media (max-width:760px){
+  #backPop{position:fixed;right:12px;top:60px;z-index:60;box-shadow:0 2px 10px rgba(0,0,0,.35);transition:transform .2s,opacity .2s}
+  #backPop.away{transform:translateY(-16px);opacity:0;pointer-events:none}
+  body.hasback #askPane{padding-top:56px!important}
+  body.hasback.mobtable #workMain{padding-top:52px}
+}
+@media (prefers-reduced-motion:reduce){#backPop{transition:none}}
+</style>
+<script>
+(function(){
+/* ===== ปุ่มย้อนกลับมุมขวาบน (24 ธ.ค. — ก้องเทสต์มือถือ: ต้องกดย้อนของเครื่องเองแล้วงง) =====
+   ตารางเต็มบนมือถือ → กลับถาม-ตอบ · หน้าอื่น → กลับหน้าแรก (มีเฉพาะบนเว็บที่มี index.html คู่กัน) */
+const b=document.createElement('button'); b.id='backPop'; b.type='button';
+const mob=matchMedia('(max-width:760px)'), web=/github\.io$/.test(location.hostname)||location.protocol==='file:'||/^(localhost|127\.)/.test(location.hostname);
+const inTable=()=>mob.matches&&document.body.classList.contains('mobtable')&&!document.body.classList.contains('editing');
+function place(){ const bar=document.getElementById('appbar'), act=bar&&bar.querySelector('.bar-actions');
+  if(mob.matches||!act){ if(b.parentNode!==document.body) document.body.appendChild(b); if(bar) b.style.top=(bar.getBoundingClientRect().bottom+8)+'px'; }
+  else { b.style.top=''; if(b.parentNode!==act) act.appendChild(b); } }
+function upd(){ place(); const t=inTable(), show=!document.body.classList.contains('editing')&&(t||web); b.hidden=!show;
+  const x=t?'← ถาม-ตอบ':'← หน้าแรก'; if(b.textContent!==x) b.textContent=x; document.body.classList.toggle('hasback',show&&mob.matches); }
+b.onclick=()=>{ if(inTable()){ const a=document.querySelector('#mobSwitch [data-m="ask"]'); if(a) a.click(); b.classList.remove('away'); upd(); } else location.href='index.html'; };
+/* เลื่อนลง = หลบ · เลื่อนขึ้นหรืออยู่บนสุด = โผล่ */
+/* หลบเฉพาะตอนนิ้วเลื่อนจริง ไม่ใช่ตอนหน้าขยับเองเพราะสลับโหมด */
+let ut=0; ['touchmove','wheel'].forEach(n=>document.addEventListener(n,()=>{ut=Date.now()},{passive:true,capture:true})); document.addEventListener('click',()=>{ ut=0; b.classList.remove('away'); },true);
+const last=new WeakMap(); document.addEventListener('scroll',e=>{ if(!mob.matches||Date.now()-ut>2000) return; const el=e.target===document?document.scrollingElement:e.target; if(!el||el.scrollHeight-el.clientHeight<40) return;
+  const y=el.scrollTop, p=last.get(el)||0; if(Math.abs(y-p)<8&&y>8) return; b.classList.toggle('away',y>p&&y>40); last.set(el,y); },true);
+new MutationObserver(upd).observe(document.body,{attributes:true,attributeFilter:['class']}); mob.addEventListener('change',upd); addEventListener('resize',upd);
+const oR=window.renderAll; window.renderAll=function(){ const r=oR.apply(this,arguments); try{upd();}catch(e){} return r; };
+upd();
+})();
+</script>
 </body>
 </html>

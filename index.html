@@ -17,6 +17,8 @@ header{background:#0d2d43;color:#fff;padding:48px 0 40px}
 header h1{margin:0 0 8px;font-size:clamp(26px,5vw,40px);line-height:1.25}
 header p{margin:0 0 22px;opacity:.85;font-size:17px;max-width:640px}
 .btn{display:inline-block;background:var(--orange);color:#111;font-weight:700;padding:12px 22px;border-radius:10px;text-decoration:none}
+button.btn{font:inherit;font-weight:700;cursor:pointer}
+header p.hint{font-size:14px;margin:12px 0 0}header p.hint a{color:#fff}
 .btn.ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.4);margin-left:8px}
 section{padding:36px 0 8px}
 h2{font-size:22px;margin:0 0 14px}
@@ -31,14 +33,15 @@ ol.flow li{margin:4px 0}
 .big{font-family:ui-monospace,Menlo,monospace;font-weight:700;font-size:22px}
 .note{color:var(--muted);font-size:13.5px}
 footer{padding:36px 0 48px;color:var(--muted);font-size:13px}
-@media (max-width:480px){.btn.ghost{margin:10px 0 0}}
+@media (max-width:480px){.btn.ghost{margin:10px 0 0 8px}}
 </style>
 </head>
 <body>
 <header><div class="wrap">
   <h1>เทียบคอม แบบเห็นสิ่งที่หน้าร้านไม่บอก</h1>
   <p>ตั้งเงื่อนไขตามการใช้งาน (เกม / ทำงาน / ทั่วไป) แล้วดูว่าเครื่องไหนผ่าน เครื่องไหนตก และตกเพราะอะไร ทุกตัวเลขกดดูที่มาได้ แอปไม่เลือกแทนคุณ</p>
-  <a class="btn" href="app.html">เริ่มเทียบ →</a><a class="btn ghost" href="ai.txt">สำหรับ AI</a>
+  <a class="btn" href="app.html">เริ่มเทียบ →</a><button class="btn ghost" id="cpAI" type="button">📋 คัดลอกให้ AI</button>
+  <p class="hint" id="cpHint" role="status">กดแล้วไปวางในแอป AI ที่ใช้อยู่ · <a href="ai.txt">ดูข้อความเต็ม</a></p>
 </div></header>
 
 <main class="wrap">
@@ -96,5 +99,16 @@ footer{padding:36px 0 48px;color:var(--muted);font-size:13px}
   PriceCom · ออกแบบและดูแลโดย ก้อง (Product Owner) · เขียนโค้ดร่วมกับ AI<br>
   สไตล์ UI ดัดแปลงจาก "LaborView – Power BI Dashboard Mockup" โดย Matheus (Matt) Francisco, Figma Community, CC BY 4.0
 </div></footer>
+<script>
+(function(){
+const b=document.getElementById('cpAI'),t=document.getElementById('cpHint');let txt='';
+const get=()=>fetch('ai.txt',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.text()}).then(x=>txt=x);
+get().catch(()=>{});
+function old(x){const a=document.createElement('textarea');a.value=x;a.style.cssText='position:fixed;opacity:0';document.body.appendChild(a);a.select();let ok=false;try{ok=document.execCommand('copy')}catch(e){}a.remove();return ok}
+b.onclick=async()=>{ let ok=false; try{ if(!txt) await get(); try{await navigator.clipboard.writeText(txt);ok=true}catch(e){ok=old(txt)} }catch(e){}
+  if(ok){ b.textContent='✅ คัดลอกแล้ว'; t.textContent='เปิดแอป AI แล้ววาง จากนั้นพิมพ์คำถามต่อท้ายได้เลย เช่น "งบ 40,000 เล่นเกม"'; setTimeout(()=>b.textContent='📋 คัดลอกให้ AI',4000); }
+  else location.href='ai.txt'; };
+})();
+</script>
 </body>
 </html>
